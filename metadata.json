@@ -1,0 +1,6 @@
+{
+  "name": "My Study Buddy",
+  "description": "Friendly AI Study Buddy that explains concepts through real-world analogies, visual storytelling, and exam key points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
